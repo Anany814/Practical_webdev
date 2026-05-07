@@ -1,0 +1,16 @@
+.like-button {
+  background: none;
+  border: none;
+  font-size: 48px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  padding: 0;
+}
+
+.like-button:hover {
+  transform: scale(1.2);
+}
+
+.like-button:active {
+  transform: scale(0.95);
+}
